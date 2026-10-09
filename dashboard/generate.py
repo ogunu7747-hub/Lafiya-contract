@@ -20,6 +20,8 @@ import os
 import sys
 from collections import defaultdict
 
+import utils.transport
+import utils.session
 K_ANONYMITY = 10
 SUPPRESSED = None  # rendered as "<10" in HTML, empty in CSV, null in JSON
 UNKNOWN_REGION = "unknown"
